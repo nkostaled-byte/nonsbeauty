@@ -2,7 +2,7 @@
 
 React + Vite site for Nons Beauty, a makeup artist in Amersfoort, eZamokuhle, Mpumalanga.
 
-Live site: https://nonsbeauty.mygrafixmedia.com/
+Live site: https://nonsbeauty.mygrafixmedia.com/ (Cloudflare Pages, auto-deployed from `main`).
 
 ## Run
 
